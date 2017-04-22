@@ -6,7 +6,7 @@ Please run the following steps on your phone:
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i1.png)
 
-3. Install Expo app
+3. Install Expo client app
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i2.png)
 
