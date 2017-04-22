@@ -1,8 +1,8 @@
 Please run the following steps on your phone:
 
-1. Click on this link to open Apple Store: https://appsto.re/us/dACI6.i
+1. Click on this link to open App Store: https://appsto.re/us/dACI6.i
 
-2. Click "Open" to confirm opening Apple Store
+2. Click "Open" to confirm opening App Store
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i1.png)
 
