@@ -10,20 +10,20 @@ Please run the following steps on your phone:
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i2.png)
 
-3. Click on this link to open the app: https://exp.host/@turbozv/bsfapp 
+4. Click on this link to open BSF app: https://exp.host/@turbozv/bsfapp
 
 5. Click on “Allow” to enable notifications
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i3.png)
 
-5. Click on “Got it” to dismiss the dialog
+6. Click on “Got it” to dismiss the dialog
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i4.png)
 
-6. Start using the app and please let us know if you find any issues
+7. Start using the app and please let us know if you find any issues
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i5.png)
 
-7. To launch the app after first installation, please launch "Expo" app and click on the arrow icon
+8. To launch the app after first installation, please launch "Expo" app and click on the arrow icon
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i6.png)
