@@ -6,8 +6,9 @@ Please run the following steps on your phone:
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/d6dcaaab3e41e6103f163d7f67b6ba74bbf7b553/docs/a1.png)
 
-3. Click on this link to open the app: https://exp.host/@turbozv/bsfapp 
-4. Click on “Open it with Expo” to open the BSF test app
+3. Click on this link to open BSF app: https://exp.host/@turbozv/bsfapp 
+
+4. Click on “Open it with Expo” to open the BSF app
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/a2.png)
 
