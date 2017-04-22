@@ -1,0 +1,11 @@
+1. Click on this link to open Google Play Store: https://play.google.com/store/apps/details?id=host.exp.exponent
+
+2. Click “INSTALL” to install Expo app
+![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/a1.png)
+
+3. Click on this link to open the app: https://exp.host/@turbozv/bsfapp 
+4. Click on “Open it with Expo” to open the BSF test app
+![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/a2.png)
+
+5. Start using the app and please let us know if you find any issues
+![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/a3.png)
