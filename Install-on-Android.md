@@ -14,3 +14,7 @@ Please run the following steps on your phone:
 5. Start using the app and please let us know if you find any issues
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/a3.png)
+
+6. To launch the app after first installation, please launch "Expo" app and click on the arrow icon
+
+     ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/a4.png)
