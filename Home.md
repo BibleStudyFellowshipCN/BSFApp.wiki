@@ -1,5 +1,10 @@
-# Installation guide
+# Install Offical version
+[Android] https://play.google.com/store/apps/details?id=org.CBSF.bsfclass
 
+[iOS] TBD
+
+
+# Install Dev version
 [iOS](https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Install-on-iOS)
 
 [Android](https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Install-on-Android)
