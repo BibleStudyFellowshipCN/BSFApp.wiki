@@ -9,9 +9,9 @@
 [iOS]https://exp-shell-app-assets.s3-us-west-1.amazonaws.com/ios%2F%40hukid%2Fcbsfapp-4f6a1b73-29ee-11e7-bf6e-000c298bd448-archive.ipa
 
 # Install Dev version
-[iOS](https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Install-on-iOS)
-
 [Android](https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Install-on-Android)
+
+[iOS](https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Install-on-iOS)
 
 # Known issues
 1. We're working on releasing the project to AppStore
