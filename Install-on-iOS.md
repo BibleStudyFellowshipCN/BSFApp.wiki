@@ -10,7 +10,7 @@ Please run the following steps on your phone:
 
      ![](https://raw.githubusercontent.com/BibleStudyFellowshipCN/BibleVerses/master/docs/i2.png)
 
-4. Click on this link to open BSF app: https://exp.host/@turbozv/bsfapp 
+4. Click on this link to open BSF app: https://exp.host/@cbsfapp/CBSFApp
 (Or you can also click on the "search icon" inside the expo app, and then enter this URL there)
 
 5. Click on “Allow” to enable notifications
