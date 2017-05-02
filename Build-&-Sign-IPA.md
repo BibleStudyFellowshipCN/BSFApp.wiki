@@ -10,3 +10,4 @@
 
 6. Log on https://itunesconnect.apple.com and publish the app
 
+Screenshots resolution: iPhone 1242 x 2208, iPad: 2048 x 2732
