@@ -1,7 +1,5 @@
 1. Install JDK: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-2. Install Android Studio: https://developer.android.com/studio/
-
 2. Download uber-apk-signer: https://github.com/patrickfav/uber-apk-signer/releases/
 
 3. Install exp via npm: "npm install -g exp"
