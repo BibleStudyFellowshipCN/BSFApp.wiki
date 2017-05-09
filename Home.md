@@ -1,7 +1,7 @@
-# Install Offical version (4/29/2017)
+# Install Offical version (5/6/2017)
 [Android] https://play.google.com/store/apps/details?id=org.cbsfappv1.bsfclass
 
-[iOS] Waiting for Review, will be available soon
+[iOS] https://appsto.re/us/A_Ktjb.i
 
 # Install Dev version (4/29/2017)
 [Android](https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Install-on-Android)
