@@ -3,7 +3,7 @@
 
 [iOS] https://appsto.re/us/A_Ktjb.i
 
-# Install Dev version (4/29/2017)
+# Install Dev version (6/19/2017)
 [Android](https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Install-on-Android)
 
 [iOS](https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Install-on-iOS)
