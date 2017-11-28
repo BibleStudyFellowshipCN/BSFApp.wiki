@@ -3,8 +3,10 @@
 
 [iOS] https://itunes.apple.com/us/app/cbsf/id1229869018?mt=8
 
-# Install Dev version
-https://expo.io/@turbozv/CBSFApp 
+# Become Beta Testers
+[Android] https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/Android-Beta-tester
+
+[iOS] https://github.com/BibleStudyFellowshipCN/BSFApp/wiki/iOS-Beta-Tester
 
 # Known issues
 N/A
