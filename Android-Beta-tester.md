@@ -2,7 +2,7 @@
 
 1. Please send your Google account email to your BSF Group Leader
 
-2. After approval, please open the link on your phone:
+2. After approval, please copy&paste the link in your phone's browser(**not open it in WeChat**):
 https://play.google.com/apps/testing/org.cbsfappv1.bsfclass
 
 You'll see this
